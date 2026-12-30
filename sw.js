@@ -1,7 +1,7 @@
 /* GPM NOTULEN RT — Service Worker
  * Cache hanya shell aplikasi. Operasi data tetap membutuhkan koneksi ke backend GAS.
  */
-const CACHE_NAME = 'gpm-notulen-rt-shell-v1.3.0';
+const CACHE_NAME = 'gpm-notulen-rt-shell-v1.2.0';
 const APP_SHELL = [
   './',
   './index.html',
